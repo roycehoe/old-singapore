@@ -12,7 +12,7 @@ export function StepsPanel({ steps }: { steps: Step[] }) {
         {steps.map((step, index) => (
           <li
             key={step.label}
-            className="flex aspect-square flex-col justify-between rounded-lg border border-border px-2.5 pt-3 pb-2 [&_svg]:h-auto [&_svg]:w-[54%] [&_svg]:self-center"
+            className="flex aspect-square max-h-66 w-full flex-col justify-between rounded-lg border border-border px-2.5 pt-3 pb-2 [&_svg]:h-auto [&_svg]:max-h-38 [&_svg]:w-[54%] [&_svg]:self-center"
           >
             {step.icon}
             <span className="text-[13px]">
