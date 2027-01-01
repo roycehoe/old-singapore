@@ -1,0 +1,88 @@
+# Old Singapore
+
+A shadcn/ui template with the look of Singapore in 1983 to 1986, led by the orange coin phone.
+
+One install sets colours, fonts and 15 restyled parts: `alert`, `badge`, `button`, `card`, `checkbox`, `dialog`, `dropdown-menu`, `input`, `label`, `select`, `switch`, `table`, `tabs`, `textarea` and `tooltip`. Other shadcn/ui parts still install the normal way and pick up the colours and fonts.
+
+## Install
+
+The registry is not published yet, so build it from a local clone first:
+
+```sh
+npx shadcn@latest build
+```
+
+This writes the install files to `public/r`.
+
+On a new Vite or Next.js site with Tailwind 4 and the `@/` import alias set up, run this in the site's folder:
+
+```sh
+npx shadcn@latest init /path/to/old-singapore/public/r/old-singapore.json -b radix
+```
+
+On a site that already uses shadcn/ui with Radix:
+
+```sh
+npx shadcn@latest add -o /path/to/old-singapore/public/r/old-singapore.json
+```
+
+This overwrites your copies of those 15 parts and your theme colours, so commit first.
+
+## Page sections
+
+Install any section on its own after the base:
+
+```sh
+npx shadcn@latest add /path/to/old-singapore/public/r/<name>.json
+```
+
+- `hero`: top banner with site name, links, heading, button and coiled cord.
+- `steps-panel`: numbered boxes, plus four pictograms (`CupPictogram`, `SpeakPictogram`, `PayPictogram`, `CollectPictogram`).
+- `hours-window`: smoked window for opening hours, placed across the edge of two colours.
+- `tiled-footer`: blue band over brown tiles.
+
+```tsx
+import { Hero } from "@/components/hero"
+import { CupPictogram, PayPictogram } from "@/components/pictograms"
+import { StepsPanel } from "@/components/steps-panel"
+import { Button } from "@/components/ui/button"
+
+export function HomeHero() {
+  return (
+    <Hero
+      name="Kopi Corner"
+      links={[{ label: "Menu", href: "#menu" }]}
+      title="Coffee the way you ask for it"
+      text="Kopi and teh, made to order."
+      action={
+        <Button variant="secondary" asChild>
+          <a href="#menu">See the menu</a>
+        </Button>
+      }
+    >
+      <StepsPanel
+        steps={[
+          { icon: <CupPictogram />, label: "Pick a drink" },
+          { icon: <PayPictogram />, label: "Pay" },
+        ]}
+      />
+    </Hero>
+  )
+}
+```
+
+See [example/App.tsx](example/App.tsx) for a whole page with every part.
+
+## Things to know
+
+- `Button` variant `"default"` is the orange key, `"secondary"` the black key and `"destructive"` the red key. `outline`, `ghost` and `link` are flat.
+- A key's front edge hangs 6px below its box (3px for small, 2px for extra small), so leave at least 20px between rows.
+- Add the class `[--lift:16px]` to make a key stand taller.
+- To change a key's colour, edit the `keycap-orange`, `keycap-black` or `keycap-red` rules in your CSS file. A `bg-` class has no effect on a key.
+- `Card` takes `variant="important"` for a black header and footer.
+- There is one look: dark mode uses the same colours.
+- Text on the blue footer must be 24px and up, or 19px and up if bold, for contrast (`TiledFooter` sets its links to 19px bold).
+
+## Changing the template
+
+Edit `registry/` and `registry.json`, run `npx shadcn@latest build` again, then reinstall with `add -o`.
