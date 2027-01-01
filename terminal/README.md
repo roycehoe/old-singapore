@@ -1,69 +1,69 @@
-# Old Singapore for the terminal
+# Coinophone for the terminal
 
-A dark terminal theme that uses the colours from the [palette](../palette/README.md).
+A dark terminal theme using colours from the old Singapore [palette](../palette/README.md).
 
 ![Terminal showing ls, git diff and a test run on a dark brown background](screenshot.png)
 
 ## iTerm2
 
-Download [Old Singapore.itermcolors](Old%20Singapore.itermcolors):
+Download [Coinophone.itermcolors](Coinophone.itermcolors):
 
 ```sh
-curl -fLo "Old Singapore.itermcolors" https://raw.githubusercontent.com/roycehoe/old-singapore/master/terminal/Old%20Singapore.itermcolors
+curl -fLO https://raw.githubusercontent.com/roycehoe/coinophone-theme/master/terminal/Coinophone.itermcolors
 ```
 
-In iTerm2, open Settings > Profiles > Colors, click Color Presets, choose Import and pick the file, then choose Old Singapore from the same menu.
+In iTerm2, open Settings > Profiles > Colors, click Color Presets, choose Import and pick the file, then choose Coinophone from the same menu.
 
 ## GNOME Terminal
 
 Download [gnome-terminal.sh](gnome-terminal.sh) and run it:
 
 ```sh
-curl -fLO https://raw.githubusercontent.com/roycehoe/old-singapore/master/terminal/gnome-terminal.sh
+curl -fLO https://raw.githubusercontent.com/roycehoe/coinophone-theme/master/terminal/gnome-terminal.sh
 sh gnome-terminal.sh
 ```
 
-This adds an Old Singapore profile and changes no other profile. The new profile starts with the default font, and you can choose it from the terminal's menu under Profiles. Running the script again updates the same profile. To remove it, delete the profile in Preferences.
+This adds a Coinophone profile and changes no other profile. The new profile starts with the default font, and you can choose it from the terminal's menu under Profiles. Running the script again updates the same profile. To remove it, delete the profile in Preferences.
 
 ## Ghostty
 
-Save [old-singapore.ghostty](old-singapore.ghostty) as `~/.config/ghostty/themes/old-singapore`:
+Save [coinophone.ghostty](coinophone.ghostty) as `~/.config/ghostty/themes/coinophone`:
 
 ```sh
 mkdir -p ~/.config/ghostty/themes
-curl -fLo ~/.config/ghostty/themes/old-singapore https://raw.githubusercontent.com/roycehoe/old-singapore/master/terminal/old-singapore.ghostty
+curl -fLo ~/.config/ghostty/themes/coinophone https://raw.githubusercontent.com/roycehoe/coinophone-theme/master/terminal/coinophone.ghostty
 ```
 
-Then put `theme = old-singapore` in the Ghostty config.
+Then put `theme = coinophone` in the Ghostty config.
 
 ## kitty
 
-Save [old-singapore.kitty.conf](old-singapore.kitty.conf) in `~/.config/kitty/`:
+Save [coinophone.kitty.conf](coinophone.kitty.conf) in `~/.config/kitty/`:
 
 ```sh
-curl -fLo ~/.config/kitty/old-singapore.kitty.conf https://raw.githubusercontent.com/roycehoe/old-singapore/master/terminal/old-singapore.kitty.conf
+curl -fLo ~/.config/kitty/coinophone.kitty.conf https://raw.githubusercontent.com/roycehoe/coinophone-theme/master/terminal/coinophone.kitty.conf
 ```
 
-Then add `include old-singapore.kitty.conf` to `kitty.conf`.
+Then add `include coinophone.kitty.conf` to `kitty.conf`.
 
 ## Alacritty
 
-For Alacritty 0.14 or later, save [old-singapore.alacritty.toml](old-singapore.alacritty.toml) in `~/.config/alacritty/`:
+For Alacritty 0.14 or later, save [coinophone.alacritty.toml](coinophone.alacritty.toml) in `~/.config/alacritty/`:
 
 ```sh
-curl -fLo ~/.config/alacritty/old-singapore.alacritty.toml https://raw.githubusercontent.com/roycehoe/old-singapore/master/terminal/old-singapore.alacritty.toml
+curl -fLo ~/.config/alacritty/coinophone.alacritty.toml https://raw.githubusercontent.com/roycehoe/coinophone-theme/master/terminal/coinophone.alacritty.toml
 ```
 
 Then add this to `alacritty.toml`:
 
 ```toml
 [general]
-import = ["~/.config/alacritty/old-singapore.alacritty.toml"]
+import = ["~/.config/alacritty/coinophone.alacritty.toml"]
 ```
 
 ## Windows Terminal
 
-Open `settings.json` from Settings, paste the contents of [old-singapore.windows-terminal.json](old-singapore.windows-terminal.json) as a new item in the `"schemes"` list, then choose Old Singapore under the profile's Appearance > Color scheme.
+Open `settings.json` from Settings, paste the contents of [coinophone.windows-terminal.json](coinophone.windows-terminal.json) as a new item in the `"schemes"` list, then choose Coinophone under the profile's Appearance > Color scheme.
 
 ## Colour slots
 

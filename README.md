@@ -1,21 +1,21 @@
-# Old Singapore
+# Coinophone
 
-A shadcn/ui template with the look of Singapore in 1983 to 1986, led by the orange coin phone.
+A shadcn/ui website template, a 20-colour palette and a terminal theme with the look of Singapore in 1983 to 1986. The name comes from the orange coin phone.
 
-One install sets colours, fonts and 16 parts: 15 restyled shadcn/ui parts (`alert`, `badge`, `button`, `card`, `checkbox`, `dialog`, `dropdown-menu`, `input`, `label`, `select`, `switch`, `table`, `tabs`, `textarea`, `tooltip`) and a new `indicator-panel` that stock shadcn/ui does not have. Other shadcn/ui parts still install the normal way and pick up the colours and fonts.
+One install of the template sets colours, fonts and 16 parts: 15 restyled shadcn/ui parts (`alert`, `badge`, `button`, `card`, `checkbox`, `dialog`, `dropdown-menu`, `input`, `label`, `select`, `switch`, `table`, `tabs`, `textarea`, `tooltip`) and a new `indicator-panel` that stock shadcn/ui does not have. Other shadcn/ui parts still install the normal way and pick up the colours and fonts.
 
 ## Install
 
 On a new Vite or Next.js site with Tailwind 4 and the `@/` import alias set up, run this in the site's folder:
 
 ```sh
-npx shadcn@latest init roycehoe/old-singapore/old-singapore -b radix
+npx shadcn@latest init roycehoe/coinophone-theme/coinophone -b radix
 ```
 
 On a site that already uses shadcn/ui with Radix:
 
 ```sh
-npx shadcn@latest add -o roycehoe/old-singapore/old-singapore
+npx shadcn@latest add -o roycehoe/coinophone-theme/coinophone
 ```
 
 This overwrites your copies of those 15 restyled parts and your theme colours, and adds `indicator-panel`, so commit first.
@@ -25,7 +25,7 @@ This overwrites your copies of those 15 restyled parts and your theme colours, a
 The template takes its main colours from a 20-colour palette and adds extra shades of its own. You can install the palette by itself:
 
 ```sh
-npx shadcn@latest add roycehoe/old-singapore/palette
+npx shadcn@latest add roycehoe/coinophone-theme/palette
 ```
 
 See [palette/README.md](palette/README.md) for where each colour comes from.
@@ -36,10 +36,10 @@ The same colours come as a dark theme for iTerm2, GNOME Terminal, Ghostty, kitty
 
 ## Page sections
 
-Install any section on its own after the base (for example, `roycehoe/old-singapore/hero`):
+Install any section on its own after the base (for example, `roycehoe/coinophone-theme/hero`):
 
 ```sh
-npx shadcn@latest add roycehoe/old-singapore/<name>
+npx shadcn@latest add roycehoe/coinophone-theme/<name>
 ```
 
 - `hero`: top banner with site name, links, heading, button and coiled cord.
@@ -112,7 +112,7 @@ import { IndicatorPanel } from "@/components/ui/indicator-panel"
 In your own clone, edit `registry/` and `registry.json`, then run `npx shadcn@latest build` to write the install files to `public/r`. Install from your clone with:
 
 ```sh
-npx shadcn@latest add -o /path/to/old-singapore/public/r/old-singapore.json
+npx shadcn@latest add -o /path/to/coinophone-theme/public/r/coinophone.json
 ```
 
 ## Licence

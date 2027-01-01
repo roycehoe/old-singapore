@@ -4,7 +4,7 @@ import plistlib
 from pathlib import Path
 
 HERE = Path(__file__).parent
-TITLE, SLUG = "Old Singapore", "old-singapore"
+TITLE, SLUG = "Coinophone", "coinophone"
 PROFILE_ID = "5d0c5b0e-1984-4c0a-9d6b-0a1c83868010"  # fixed, so a second run updates the same GNOME profile
 HEX = {c["id"]: c["hex"] for c in json.loads((HERE / "../palette/palette.json").read_text())["colours"]}
 
@@ -73,7 +73,7 @@ def windows_terminal():
 
 def gnome_terminal():
     return f"""#!/bin/sh
-# Adds an "{TITLE}" profile to GNOME Terminal. Your other profiles are not changed.
+# Adds a "{TITLE}" profile to GNOME Terminal. Your other profiles are not changed.
 set -eu
 
 id={PROFILE_ID}

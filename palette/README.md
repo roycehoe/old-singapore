@@ -1,15 +1,15 @@
-# Old Singapore palette
+# Coinophone palette
 
 ![The 20 colours in a row](swatches/all.svg)
 
-Old Singapore is a 20-colour palette for websites, like Nord or Dracula. Most colours come from objects and places of 1982 to 1986, or the 1980s where no exact year is known. They were measured from photos, so they are approximate. Two were set by eye, and two came from a photo corrected against a postcard's white border, as marked below.
+Coinophone is a 20-colour palette from old Singapore for websites and the [terminal theme](../terminal/README.md), like Nord or Dracula. Most colours come from objects and places of 1982 to 1986, or the 1980s where no exact year is known. They were measured from photos, so they are approximate. Two were set by eye, and two came from a photo corrected against a postcard's white border, as marked below.
 
 For plain CSS, copy [palette.css](palette.css) into your site and use it as in `color: var(--phone-key)`.
 
 On a Tailwind 4 site with shadcn/ui set up, add the palette for classes like `bg-phone-orange`:
 
 ```sh
-npx shadcn@latest add roycehoe/old-singapore/palette
+npx shadcn@latest add roycehoe/coinophone-theme/palette
 ```
 
 [palette.json](palette.json) has the same colours with origin, date and source for other tools.

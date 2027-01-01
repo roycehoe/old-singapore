@@ -1,12 +1,12 @@
 {
   "$schema": "https://ui.shadcn.com/schema/registry.json",
-  "name": "old-singapore",
-  "homepage": "https://github.com/roycehoe/old-singapore",
+  "name": "coinophone",
+  "homepage": "https://github.com/roycehoe/coinophone-theme",
   "items": [
     {
-      "name": "old-singapore",
+      "name": "coinophone",
       "type": "registry:base",
-      "title": "Old Singapore",
+      "title": "Coinophone",
       "description": "Colours, fonts and restyled shadcn/ui parts, drawn from an orange Singapore coin phone of the 1980s.",
       "config": {
         "style": "radix-nova",
@@ -435,7 +435,7 @@
     {
       "name": "palette",
       "type": "registry:theme",
-      "title": "Old Singapore palette",
+      "title": "Coinophone palette",
       "description": "The 20 palette colours as Tailwind colours, such as bg-phone-orange.",
       "cssVars": {
         "light": {
