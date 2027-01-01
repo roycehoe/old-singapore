@@ -1,0 +1,23 @@
+{
+  "name": "Old Singapore",
+  "black": "#352725",
+  "red": "#fa3a58",
+  "green": "#adb46b",
+  "yellow": "#f6d22d",
+  "blue": "#6e81a7",
+  "purple": "#f39242",
+  "cyan": "#3d8e9e",
+  "white": "#c5c3b8",
+  "brightBlack": "#8f856f",
+  "brightRed": "#e9ac98",
+  "brightGreen": "#adb46b",
+  "brightYellow": "#eccf91",
+  "brightBlue": "#6e81a7",
+  "brightPurple": "#f39242",
+  "brightCyan": "#3d8e9e",
+  "brightWhite": "#eee5d6",
+  "background": "#201613",
+  "foreground": "#eee5d6",
+  "cursorColor": "#f39242",
+  "selectionBackground": "#513538"
+}
