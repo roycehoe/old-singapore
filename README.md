@@ -2,7 +2,7 @@
 
 A shadcn/ui template with the look of Singapore in 1983 to 1986, led by the orange coin phone.
 
-One install sets colours, fonts and 15 restyled parts: `alert`, `badge`, `button`, `card`, `checkbox`, `dialog`, `dropdown-menu`, `input`, `label`, `select`, `switch`, `table`, `tabs`, `textarea` and `tooltip`. Other shadcn/ui parts still install the normal way and pick up the colours and fonts.
+One install sets colours, fonts and 16 parts: 15 restyled shadcn/ui parts (`alert`, `badge`, `button`, `card`, `checkbox`, `dialog`, `dropdown-menu`, `input`, `label`, `select`, `switch`, `table`, `tabs`, `textarea`, `tooltip`) and a new `indicator-panel` that stock shadcn/ui does not have. Other shadcn/ui parts still install the normal way and pick up the colours and fonts.
 
 ## Install
 
@@ -18,7 +18,7 @@ On a site that already uses shadcn/ui with Radix:
 npx shadcn@latest add -o roycehoe/old-singapore/old-singapore
 ```
 
-This overwrites your copies of those 15 parts and your theme colours, so commit first.
+This overwrites your copies of those 15 restyled parts and your theme colours, and adds `indicator-panel`, so commit first.
 
 ## Palette
 
@@ -77,11 +77,29 @@ See [example/App.tsx](example/App.tsx) for a whole page with every part.
 
 ## Things to know
 
-- `Button` variant `"default"` is the orange key, `"secondary"` the black key and `"destructive"` the red key. `outline`, `ghost` and `link` are flat.
+- `Button` variant `"default"` is the orange key, `"secondary"` the black key, `"destructive"` the red key and `"outline"` the cream key. Only `ghost` and `link` are flat.
 - A key's front edge hangs 6px below its box (3px for small, 2px for extra small), so leave at least 20px between rows.
 - Add the class `[--lift:16px]` to make a key stand taller.
-- To change a key's colour, edit the `keycap-orange`, `keycap-black` or `keycap-red` rules in your CSS file. A `bg-` class has no effect on a key.
+- To change a key's colour, edit the `keycap-orange`, `keycap-black`, `keycap-red` or `keycap-cream` rules in your CSS file. A `bg-` class has no effect on a key.
 - `Card` takes `variant="important"` for a black header and footer.
+- `IndicatorPanel` shows a green and a red lamp with `ready` and `failed` (`{ label, instruction }`), plus optional `lit` (`"ready"`, `"failed"`, or omitted to leave both dark). Both instructions stay printed; a screen reader hears only the lit one.
+
+```tsx
+import { IndicatorPanel } from "@/components/ui/indicator-panel"
+
+<IndicatorPanel
+  ready={{ label: "Order ready", instruction: "Collect it at the counter." }}
+  failed={{
+    label: "Payment failed",
+    instruction: "Try another card, or pay at the counter.",
+  }}
+  lit="ready"
+/>
+```
+
+- `Alert` is the same panel with one always-lit lamp (green for `"default"`, red for `"destructive"`), for a single message.
+- `Switch` fixes `ON` and `OFF` in `registry/ui/switch.tsx`, so edit that file for another language.
+- `Checkbox` is a 32px by 18px oval rather than a square.
 - There is one look: dark mode uses the same colours.
 - Text on the blue footer must be 24px and up, or 19px and up if bold, for contrast (`TiledFooter` sets its links to 19px bold).
 
