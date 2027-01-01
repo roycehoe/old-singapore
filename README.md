@@ -6,34 +6,26 @@ One install sets colours, fonts and 15 restyled parts: `alert`, `badge`, `button
 
 ## Install
 
-The registry is not published yet, so build it from a local clone first:
-
-```sh
-npx shadcn@latest build
-```
-
-This writes the install files to `public/r`.
-
 On a new Vite or Next.js site with Tailwind 4 and the `@/` import alias set up, run this in the site's folder:
 
 ```sh
-npx shadcn@latest init /path/to/old-singapore/public/r/old-singapore.json -b radix
+npx shadcn@latest init roycehoe/old-singapore/old-singapore -b radix
 ```
 
 On a site that already uses shadcn/ui with Radix:
 
 ```sh
-npx shadcn@latest add -o /path/to/old-singapore/public/r/old-singapore.json
+npx shadcn@latest add -o roycehoe/old-singapore/old-singapore
 ```
 
 This overwrites your copies of those 15 parts and your theme colours, so commit first.
 
 ## Page sections
 
-Install any section on its own after the base:
+Install any section on its own after the base (for example, `roycehoe/old-singapore/hero`):
 
 ```sh
-npx shadcn@latest add /path/to/old-singapore/public/r/<name>.json
+npx shadcn@latest add roycehoe/old-singapore/<name>
 ```
 
 - `hero`: top banner with site name, links, heading, button and coiled cord.
@@ -85,4 +77,10 @@ See [example/App.tsx](example/App.tsx) for a whole page with every part.
 
 ## Changing the template
 
-Edit `registry/` and `registry.json`, run `npx shadcn@latest build` again, then reinstall with `add -o`.
+In your own clone, edit `registry/` and `registry.json`, then run `npx shadcn@latest build` to write the install files to `public/r`. Install from your clone with:
+
+```sh
+npx shadcn@latest add -o /path/to/old-singapore/public/r/old-singapore.json
+```
+
+The parts in `registry/ui` are modified from shadcn/ui; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for its MIT licence.
