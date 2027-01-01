@@ -1,6 +1,6 @@
 # Third-party notices
 
-The files in `registry/ui` are modified from shadcn/ui (https://github.com/shadcn-ui/ui), under this licence:
+The files in `registry/ui`, except `indicator-panel.tsx`, are modified from shadcn/ui (https://github.com/shadcn-ui/ui), under this licence:
 
 MIT License
 
