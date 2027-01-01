@@ -134,13 +134,26 @@
       }
     },
     {
+      "id": "stamp-red",
+      "name": "Stamp red",
+      "hex": "#fa3a58",
+      "group": "Accents",
+      "origin": "Total Defence stamp, \"This is our country\"",
+      "date": "26 October 1984",
+      "use": "Errors on dark page",
+      "source": {
+        "name": "Mystampedia",
+        "url": "https://mystampedia.blogspot.com/2023/01/total-defence.html"
+      }
+    },
+    {
       "id": "yishun-salmon",
       "name": "Yishun salmon",
       "hex": "#e9ac98",
       "group": "Accents",
       "origin": "Painted wall of an HDB block, Yishun",
       "date": "1985/86",
-      "use": "New, errors on dark, charts",
+      "use": "New, charts",
       "source": {
         "name": "HDB Annual Report 1985/86",
         "url": "https://commons.wikimedia.org/wiki/File:HDB_Annual_Report_1985-1986.pdf",
@@ -154,11 +167,24 @@
       "group": "Accents",
       "origin": "Wavy corridor walls of an HDB block, Hougang",
       "date": "1985/86",
-      "use": "Warnings, links on dark, charts",
+      "use": "Warnings on light, links on dark, charts",
       "source": {
         "name": "HDB Annual Report 1985/86",
         "url": "https://commons.wikimedia.org/wiki/File:HDB_Annual_Report_1985-1986.pdf",
         "page": 13
+      }
+    },
+    {
+      "id": "leaflet-yellow",
+      "name": "Leaflet yellow",
+      "hex": "#f6d22d",
+      "group": "Accents",
+      "origin": "Public Utilities Board leaflet, \"What's in a bill?\"",
+      "date": "About the 1980s",
+      "use": "Warnings on dark",
+      "source": {
+        "name": "Roots, National Heritage Board",
+        "url": "https://www.roots.gov.sg/Collection-Landing/listing/1322039"
       }
     },
     {
@@ -168,11 +194,25 @@
       "group": "Accents",
       "origin": "Sofa seat in a museum's HDB living room",
       "date": "1970s to 1980s display",
-      "use": "Open, success, charts",
+      "use": "Open, success on dark, charts",
       "source": {
         "name": "Wikimedia Commons",
         "url": "https://commons.wikimedia.org/wiki/File:HDB_living_room_(1970s_and_1980s),_Singapore_History_Gallery,_National_Museum_of_Singapore_-_20151125-01.jpg"
       }
+    },
+    {
+      "id": "shutter-green",
+      "name": "Shutter green",
+      "hex": "#396558",
+      "group": "Accents",
+      "origin": "Upstairs shophouse shutters on the postcard \"Chinatown by Day\"",
+      "date": "About the 1980s",
+      "use": "Success on light",
+      "source": {
+        "name": "Roots, National Heritage Board",
+        "url": "https://www.roots.gov.sg/Collection-Landing/listing/1191882"
+      },
+      "note": "Photo corrected against the postcard's white border, though printing may have shifted the colour."
     },
     {
       "id": "orchard-green",
@@ -186,6 +226,20 @@
         "name": "Roots, National Heritage Board",
         "url": "https://www.roots.gov.sg/Collection-Landing/listing/1210924"
       }
+    },
+    {
+      "id": "awning-turquoise",
+      "name": "Awning turquoise",
+      "hex": "#3d8e9e",
+      "group": "Accents",
+      "origin": "Shop awning on the postcard \"Chinatown by Day\"",
+      "date": "About the 1980s",
+      "use": "Folder names and highlights on dark page",
+      "source": {
+        "name": "Roots, National Heritage Board",
+        "url": "https://www.roots.gov.sg/Collection-Landing/listing/1191882"
+      },
+      "note": "Photo corrected against the postcard's white border, though printing may have shifted the colour."
     },
     {
       "id": "dragon-blue",

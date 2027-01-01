@@ -1,8 +1,8 @@
 # Old Singapore palette
 
-![The 16 colours in a row](swatches/all.svg)
+![The 20 colours in a row](swatches/all.svg)
 
-Old Singapore is a 16-colour palette for websites, like Nord or Dracula. Its colours come from real objects and places, mostly from 1982 to 1986. They were measured from photos, so they are approximate. Two were set by eye, as marked below.
+Old Singapore is a 20-colour palette for websites, like Nord or Dracula. Most colours come from objects and places of 1982 to 1986, or the 1980s where no exact year is known. They were measured from photos, so they are approximate. Two were set by eye, and two came from a photo corrected against a postcard's white border, as marked below.
 
 For plain CSS, copy [palette.css](palette.css) into your site and use it as in `color: var(--phone-key)`.
 
@@ -38,16 +38,22 @@ npx shadcn@latest add roycehoe/old-singapore/palette
 |---|---|---|---|---|
 | ![](swatches/phone-orange.svg) | Phone orange | `#f39242` | Shell of the coin phone, 1980s. [National Museum of Singapore](https://www.roots.gov.sg/Collection-Landing/listing/1353374) | Main button, top of the page, charts |
 | ![](swatches/bus-red.svg) | Bus red | `#980e0d` | Lower half of an SBS double-decker, undated photo of the 1980s livery. [Remember Singapore](https://remembersingapore.org/2011/09/03/taking-an-old-bus-ride/) | Delete button, errors on light |
-| ![](swatches/yishun-salmon.svg) | Yishun salmon | `#e9ac98` | Painted wall of an HDB block, Yishun, 1985/86. [HDB Annual Report 1985/86, PDF page 71](https://commons.wikimedia.org/wiki/File:HDB_Annual_Report_1985-1986.pdf) | New, errors on dark, charts |
-| ![](swatches/corridor-yellow.svg) | Corridor yellow | `#eccf91` | Wavy corridor walls of an HDB block, Hougang, 1985/86. [HDB Annual Report 1985/86, PDF page 13](https://commons.wikimedia.org/wiki/File:HDB_Annual_Report_1985-1986.pdf) | Warnings, links on dark, charts |
-| ![](swatches/sofa-green.svg) | Sofa green | `#adb46b` | Sofa seat in a museum's HDB living room, 1970s to 1980s display. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:HDB_living_room_%281970s_and_1980s%29,_Singapore_History_Gallery,_National_Museum_of_Singapore_-_20151125-01.jpg) | Open, success, charts |
+| ![](swatches/stamp-red.svg) | Stamp red | `#fa3a58` | Total Defence stamp, "This is our country", 26 October 1984. [Mystampedia](https://mystampedia.blogspot.com/2023/01/total-defence.html) | Errors on dark page |
+| ![](swatches/yishun-salmon.svg) | Yishun salmon | `#e9ac98` | Painted wall of an HDB block, Yishun, 1985/86. [HDB Annual Report 1985/86, PDF page 71](https://commons.wikimedia.org/wiki/File:HDB_Annual_Report_1985-1986.pdf) | New, charts |
+| ![](swatches/corridor-yellow.svg) | Corridor yellow | `#eccf91` | Wavy corridor walls of an HDB block, Hougang, 1985/86. [HDB Annual Report 1985/86, PDF page 13](https://commons.wikimedia.org/wiki/File:HDB_Annual_Report_1985-1986.pdf) | Warnings on light, links on dark, charts |
+| ![](swatches/leaflet-yellow.svg) | Leaflet yellow | `#f6d22d` | Public Utilities Board leaflet, "What's in a bill?", about the 1980s. [Roots, National Heritage Board](https://www.roots.gov.sg/Collection-Landing/listing/1322039) | Warnings on dark |
+| ![](swatches/sofa-green.svg) | Sofa green | `#adb46b` | Sofa seat in a museum's HDB living room, 1970s to 1980s display. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:HDB_living_room_%281970s_and_1980s%29,_Singapore_History_Gallery,_National_Museum_of_Singapore_-_20151125-01.jpg) | Open, success on dark, charts |
+| ![](swatches/shutter-green.svg) | Shutter green | `#396558` | Upstairs shophouse shutters on the postcard "Chinatown by Day", about the 1980s. Photo corrected against the white border, though printing may have shifted the colour. [Roots, National Heritage Board](https://www.roots.gov.sg/Collection-Landing/listing/1191882) | Success on light |
 | ![](swatches/orchard-green.svg) | Orchard green | `#287578` | Roof of the Dynasty Hotel, Orchard Road, early 1980s postcard. [Roots, National Heritage Board](https://www.roots.gov.sg/Collection-Landing/listing/1210924) | Charts |
+| ![](swatches/awning-turquoise.svg) | Awning turquoise | `#3d8e9e` | Shop awning on the postcard "Chinatown by Day", about the 1980s. Photo corrected against the white border, though printing may have shifted the colour. [Roots, National Heritage Board](https://www.roots.gov.sg/Collection-Landing/listing/1191882) | Folder names and highlights on dark page |
 | ![](swatches/dragon-blue.svg) | Dragon blue | `#6e81a7` | Mosaic on the dragon playground, Bedok, 1982. [Remember Singapore](https://remembersingapore.org/2025/07/31/singapore-recognisable-logos-1) | Footer, charts |
 | ![](swatches/stamp-violet.svg) | Stamp violet | `#614097` | Total Defence stamp, "We work together", 26 October 1984. [Mystampedia](https://mystampedia.blogspot.com/2023/01/total-defence.html) | Links on light |
 
 ## Contrast
 
-- Bus red, Orchard green, Stamp violet and the other darks are too dark for text on Hawker floor, so use them as backgrounds there.
-- Stamp violet links are for Phone base; on Phone card they fall just short of the usual 4.5:1 minimum (4.42).
+- On Hawker floor, Stamp red (4.90), Awning turquoise (4.69) and Leaflet yellow (11.96) pass the 4.5:1 minimum for text. On Phone key (the dark card), Leaflet yellow passes (9.65), while Stamp red (3.96) and Awning turquoise (3.79) are for large text only.
+- Bus red, Shutter green (2.68), Orchard green, Stamp violet and the other darks are too dark for text on Hawker floor, so use them as backgrounds there.
+- On Phone base, Shutter green passes for text (5.29). Awning turquoise (3.02), Stamp red (2.89) and Leaflet yellow (1.19) fall short, so those three are for dark pages only.
+- Stamp violet links are for Phone base; on Phone card they fall just short of 4.5:1 (4.42).
 - Phone key text on Dragon blue must be large (3.65).
 
