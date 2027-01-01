@@ -1,0 +1,365 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "old-singapore",
+  "homepage": "https://github.com/roycehoe/old-singapore",
+  "items": [
+    {
+      "name": "old-singapore",
+      "type": "registry:base",
+      "title": "Old Singapore",
+      "description": "Colours, fonts and restyled shadcn/ui parts, drawn from an orange Singapore coin phone of the 1980s.",
+      "config": {
+        "style": "radix-nova",
+        "iconLibrary": "lucide",
+        "tailwind": {
+          "baseColor": "neutral"
+        }
+      },
+      "dependencies": [
+        "radix-ui",
+        "class-variance-authority",
+        "cn",
+        "lucide-react",
+        "tw-animate-css",
+        "@fontsource/caprasimo",
+        "@fontsource/oswald",
+        "@fontsource-variable/inter"
+      ],
+      "registryDependencies": ["utils"],
+      "cssVars": {
+        "theme": {
+          "font-sans": "'Inter Variable', Helvetica, Arial, sans-serif",
+          "font-heading": "Caprasimo, 'Cooper Black', serif",
+          "font-key": "Oswald, 'Arial Narrow', sans-serif",
+          "color-destructive-foreground": "var(--destructive-foreground)",
+          "color-destructive-lit": "var(--destructive-lit)",
+          "color-tile-brown": "var(--tile-brown)",
+          "color-dragon-blue": "var(--dragon-blue)",
+          "color-dragon-lit": "var(--dragon-lit)",
+          "color-sofa-green": "var(--sofa-green)",
+          "color-key-numeral": "var(--key-numeral)",
+          "color-coin-window": "var(--coin-window)",
+          "color-smoke": "var(--smoke)"
+        },
+        "light": {
+          "radius": "8px",
+          "background": "#eee5d6",
+          "foreground": "#352725",
+          "card": "#c5c3b8",
+          "card-foreground": "#352725",
+          "popover": "#c5c3b8",
+          "popover-foreground": "#352725",
+          "primary": "#f39242",
+          "primary-foreground": "#352725",
+          "secondary": "#352725",
+          "secondary-foreground": "#e6d8c5",
+          "muted": "#c5c3b8",
+          "muted-foreground": "#513538",
+          "accent": "#d2b183",
+          "accent-foreground": "#352725",
+          "destructive": "#980e0d",
+          "destructive-foreground": "#eee5d6",
+          "destructive-lit": "#f0a79f",
+          "border": "#352725",
+          "input": "#352725",
+          "ring": "#513538",
+          "chart-1": "#f39242",
+          "chart-2": "#6e81a7",
+          "chart-3": "#adb46b",
+          "chart-4": "#980e0d",
+          "chart-5": "#5b3c14",
+          "sidebar": "#c5c3b8",
+          "sidebar-foreground": "#352725",
+          "sidebar-primary": "#f39242",
+          "sidebar-primary-foreground": "#352725",
+          "sidebar-accent": "#d2b183",
+          "sidebar-accent-foreground": "#352725",
+          "sidebar-border": "#352725",
+          "sidebar-ring": "#513538",
+          "tile-brown": "#5b3c14",
+          "dragon-blue": "#6e81a7",
+          "dragon-lit": "#8f9cb8",
+          "sofa-green": "#adb46b",
+          "key-numeral": "#e6d8c5",
+          "coin-window": "#3d3224",
+          "smoke": "rgba(61, 50, 36, 0.77)"
+        },
+        "dark": {
+          "radius": "8px",
+          "background": "#eee5d6",
+          "foreground": "#352725",
+          "card": "#c5c3b8",
+          "card-foreground": "#352725",
+          "popover": "#c5c3b8",
+          "popover-foreground": "#352725",
+          "primary": "#f39242",
+          "primary-foreground": "#352725",
+          "secondary": "#352725",
+          "secondary-foreground": "#e6d8c5",
+          "muted": "#c5c3b8",
+          "muted-foreground": "#513538",
+          "accent": "#d2b183",
+          "accent-foreground": "#352725",
+          "destructive": "#980e0d",
+          "destructive-foreground": "#eee5d6",
+          "destructive-lit": "#f0a79f",
+          "border": "#352725",
+          "input": "#352725",
+          "ring": "#513538",
+          "chart-1": "#f39242",
+          "chart-2": "#6e81a7",
+          "chart-3": "#adb46b",
+          "chart-4": "#980e0d",
+          "chart-5": "#5b3c14",
+          "sidebar": "#c5c3b8",
+          "sidebar-foreground": "#352725",
+          "sidebar-primary": "#f39242",
+          "sidebar-primary-foreground": "#352725",
+          "sidebar-accent": "#d2b183",
+          "sidebar-accent-foreground": "#352725",
+          "sidebar-border": "#352725",
+          "sidebar-ring": "#513538",
+          "tile-brown": "#5b3c14",
+          "dragon-blue": "#6e81a7",
+          "dragon-lit": "#8f9cb8",
+          "sofa-green": "#adb46b",
+          "key-numeral": "#e6d8c5",
+          "coin-window": "#3d3224",
+          "smoke": "rgba(61, 50, 36, 0.77)"
+        }
+      },
+      "css": {
+        "@import \"@fontsource/caprasimo\"": {},
+        "@import \"@fontsource/oswald/500.css\"": {},
+        "@import \"@fontsource-variable/inter\"": {},
+        "@layer base": {
+          "html": {
+            "@apply font-sans": {}
+          },
+          "h1, h2": {
+            "font-family": "var(--font-heading)",
+            "letter-spacing": "-0.02em",
+            "line-height": "1.05"
+          }
+        },
+        "@utility keycap": {
+          "position": "relative",
+          "isolation": "isolate",
+          "&::before": {
+            "content": "\"\"",
+            "position": "absolute",
+            "z-index": "-2",
+            "inset": "0 0 calc(4px - var(--lift, 10px))",
+            "border": "solid",
+            "border-width": "4px 6px var(--lift, 10px)",
+            "border-color": "var(--cap-top) var(--cap-side) var(--cap-front)",
+            "border-radius": "9px",
+            "background": "var(--cap-side)",
+            "box-shadow": "0 0 0 1px rgba(40, 22, 14, 0.55), 0 2px 2px rgba(40, 22, 14, 0.45), 0 7px 8px rgba(40, 22, 14, 0.36)"
+          },
+          "&::after": {
+            "content": "\"\"",
+            "position": "absolute",
+            "z-index": "-1",
+            "inset": "3px 5px",
+            "border-radius": "6px",
+            "background": "linear-gradient(90deg, transparent, #fff 18% 82%, transparent) 50% 1px / max(46%, 16px) 1.5px no-repeat, radial-gradient(52% 52% at 50% 106%, var(--glow), transparent) no-repeat, linear-gradient(var(--face-top), var(--face) 46% 66%, var(--face-low))",
+            "box-shadow": "inset 0 0 0 1px rgba(255, 255, 255, 0.1), inset 0 -1px 1px rgba(255, 255, 255, 0.22), 0 1px 1px rgba(0, 0, 0, 0.3)"
+          },
+          "&:active": {
+            "transform": "translateY(calc(var(--lift, 10px) / 2))"
+          },
+          "&:active::before": {
+            "bottom": "calc(4px - var(--lift, 10px) / 2)",
+            "border-bottom-width": "calc(var(--lift, 10px) / 2)",
+            "box-shadow": "0 0 0 1px rgba(40, 22, 14, 0.6), 0 1px 1px rgba(40, 22, 14, 0.4)"
+          },
+          "&:focus-visible": {
+            "outline": "none"
+          },
+          "&:focus-visible::before": {
+            "outline": "3px solid var(--ring)",
+            "outline-offset": "2px"
+          }
+        },
+        "@utility keycap-orange": {
+          "--cap-top": "#ffcb9c",
+          "--cap-side": "#cf6c22",
+          "--cap-front": "#9c450b",
+          "--face-top": "#f79d52",
+          "--face": "#f08c39",
+          "--face-low": "#f7a45c",
+          "--glow": "rgba(255, 232, 200, 0.75)",
+          "&:hover": {
+            "--face": "#f59a4b"
+          }
+        },
+        "@utility keycap-black": {
+          "--cap-top": "#6f6264",
+          "--cap-side": "#2e2322",
+          "--cap-front": "#120c0b",
+          "--face-top": "#575058",
+          "--face": "#2a2022",
+          "--face-low": "#3f3639",
+          "--glow": "rgba(170, 186, 222, 0.62)",
+          "&:hover": {
+            "--face": "#3a2c2a"
+          }
+        },
+        "@utility keycap-red": {
+          "--cap-top": "#d97169",
+          "--cap-side": "#6f0b0a",
+          "--cap-front": "#450404",
+          "--face-top": "#ad2420",
+          "--face": "#8f0d0c",
+          "--face-low": "#a81d1a",
+          "--glow": "rgba(255, 178, 165, 0.5)",
+          "&:hover": {
+            "--face": "#a31412"
+          }
+        },
+        "@utility keycap-flat": {
+          "background": "linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.9) 18% 82%, transparent) 50% 1px / 46% 1.5px no-repeat, radial-gradient(58% 46% at 50% 104%, rgba(188, 200, 226, 0.42), transparent) no-repeat, linear-gradient(#43332f, #2b201f 34% 62%, #4a3c3c)",
+          "box-shadow": "0 3px 0 #1c1413, 0 5px 4px rgba(40, 22, 14, 0.4)"
+        },
+        "@utility sunken": {
+          "position": "relative",
+          "background": "linear-gradient(118deg, transparent calc(100% - 130px), rgba(255, 255, 255, 0.26) calc(100% - 129px) calc(100% - 92px), transparent calc(100% - 91px) calc(100% - 82px), rgba(255, 255, 255, 0.16) calc(100% - 81px)), radial-gradient(70% 90% at 88% 8%, rgba(255, 255, 255, 0.24), transparent) var(--card)",
+          "box-shadow": "0 0 0 1px rgba(53, 39, 37, 0.75), -1px 2px 0 1px rgba(255, 255, 255, 0.5)",
+          "&::after": {
+            "content": "\"\"",
+            "position": "absolute",
+            "inset": "0",
+            "border-radius": "inherit",
+            "pointer-events": "none",
+            "box-shadow": "inset -1px 2px 1px rgba(40, 26, 20, 0.6), inset -4px 7px 0 rgba(74, 54, 42, 0.78), inset -5px 8px 0 rgba(255, 255, 255, 0.66), inset 3px -3px 1px rgba(255, 255, 255, 0.55), inset -10px 17px 5px -4px rgba(53, 39, 37, 0.3), inset -14px 24px 14px -6px rgba(53, 39, 37, 0.24)"
+          }
+        },
+        "@utility recessed": {
+          "box-shadow": "inset -1px 3px 0 rgba(74, 54, 42, 0.38), inset -2px 7px 6px -3px rgba(53, 39, 37, 0.28), 0 1px 0 rgba(255, 255, 255, 0.7)"
+        },
+        "@utility recessed-deep": {
+          "box-shadow": "0 0 0 1px rgba(53, 39, 37, 0.75), 0 2px 0 1px rgba(255, 255, 255, 0.5), inset -1px 3px 0 rgba(74, 54, 42, 0.55), inset -2px 8px 6px -3px rgba(53, 39, 37, 0.3)"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/ui/alert.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/ui/badge.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/ui/button.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/ui/card.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/ui/checkbox.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/ui/dialog.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/ui/dropdown-menu.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/ui/input.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/ui/label.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/ui/select.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/ui/switch.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/ui/table.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/ui/tabs.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/ui/textarea.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/ui/tooltip.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "hero",
+      "type": "registry:block",
+      "title": "Hero",
+      "description": "Orange top banner with the site name, links, a heading, a button and the phone's coiled cord.",
+      "files": [
+        {
+          "path": "registry/sections/hero.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/sections/coiled-cord.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "steps-panel",
+      "type": "registry:block",
+      "title": "Steps panel",
+      "description": "The phone's instruction card: numbered boxes with a pictogram in each.",
+      "files": [
+        {
+          "path": "registry/sections/steps-panel.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/sections/pictograms.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "hours-window",
+      "type": "registry:block",
+      "title": "Hours window",
+      "description": "The coin return window, for opening hours or another short notice.",
+      "files": [
+        {
+          "path": "registry/sections/hours-window.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "tiled-footer",
+      "type": "registry:block",
+      "title": "Tiled footer",
+      "description": "Blue band over brown playground tiles.",
+      "files": [
+        {
+          "path": "registry/sections/tiled-footer.tsx",
+          "type": "registry:component"
+        }
+      ]
+    }
+  ]
+}
