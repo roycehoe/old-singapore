@@ -111,4 +111,6 @@ In your own clone, edit `registry/` and `registry.json`, then run `npx shadcn@la
 npx shadcn@latest add -o /path/to/old-singapore/public/r/old-singapore.json
 ```
 
-The parts in `registry/ui` are modified from shadcn/ui; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for its MIT licence.
+## Licence
+
+This template is under the MIT licence; see [LICENSE](LICENSE). The parts in `registry/ui` (except `indicator-panel.tsx`) are modified from shadcn/ui; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for its MIT licence.
