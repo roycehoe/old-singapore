@@ -20,6 +20,16 @@ npx shadcn@latest add -o roycehoe/old-singapore/old-singapore
 
 This overwrites your copies of those 15 parts and your theme colours, so commit first.
 
+## Palette
+
+The template takes its main colours from a 16-colour palette and adds extra shades of its own. You can install the palette by itself:
+
+```sh
+npx shadcn@latest add roycehoe/old-singapore/palette
+```
+
+See [palette/README.md](palette/README.md) for where each colour comes from.
+
 ## Page sections
 
 Install any section on its own after the base (for example, `roycehoe/old-singapore/hero`):

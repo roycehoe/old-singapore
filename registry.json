@@ -360,6 +360,32 @@
           "type": "registry:component"
         }
       ]
+    },
+    {
+      "name": "palette",
+      "type": "registry:theme",
+      "title": "Old Singapore palette",
+      "description": "The 16 palette colours as Tailwind colours, such as bg-phone-orange.",
+      "cssVars": {
+        "light": {
+          "hawker-floor": "#201613",
+          "phone-key": "#352725",
+          "magazine-brown": "#513538",
+          "playground-tile": "#5b3c14",
+          "hawker-concrete": "#8f856f",
+          "phone-base": "#eee5d6",
+          "phone-card": "#c5c3b8",
+          "magazine-tan": "#d2b183",
+          "phone-orange": "#f39242",
+          "bus-red": "#980e0d",
+          "yishun-salmon": "#e9ac98",
+          "corridor-yellow": "#eccf91",
+          "sofa-green": "#adb46b",
+          "orchard-green": "#287578",
+          "dragon-blue": "#6e81a7",
+          "stamp-violet": "#614097"
+        }
+      }
     }
   ]
 }
