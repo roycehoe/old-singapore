@@ -3,14 +3,13 @@ import { cva, type VariantProps } from "class-variance-authority"
 import { cn } from "cn"
 
 const alertVariants = cva(
-  "group/alert relative grid w-full overflow-hidden rounded-4xl border text-left text-[15px] has-data-[slot=alert-action]:pr-18 has-[>svg]:grid-cols-[auto_1fr] *:[svg]:mt-3.5 *:[svg]:ml-5 *:[svg:not([class*='size-'])]:size-4",
+  "group/alert lamp-housing relative grid w-full rounded-xl p-2.5 text-center text-[15px] has-data-[slot=alert-action]:pr-18 *:[svg]:absolute *:[svg]:top-5.5 *:[svg]:left-5.5 *:[svg]:z-1 *:[svg:not([class*='size-'])]:size-4",
   {
     variants: {
       variant: {
         default:
-          "border-border bg-card text-card-foreground *:data-[slot=alert-title]:pb-0 *:data-[slot=alert-description]:pt-1",
-        destructive:
-          "border-destructive bg-background text-destructive *:data-[slot=alert-description]:bg-destructive *:data-[slot=alert-description]:text-destructive-foreground",
+          "*:data-[slot=alert-title]:lamp-ready *:[svg]:text-foreground",
+        destructive: "*:data-[slot=alert-title]:lamp-failed",
       },
     },
     defaultVariants: {
@@ -38,8 +37,9 @@ function AlertTitle({ className, ...props }: React.ComponentProps<"div">) {
   return (
     <div
       data-slot="alert-title"
+      data-lit="true"
       className={cn(
-        "px-5 py-2.5 font-bold group-has-[>svg]/alert:pl-2.5 [&_a]:underline [&_a]:underline-offset-3",
+        "lamp group-has-[>svg]/alert:px-9 [&_a]:underline [&_a]:underline-offset-3",
         className
       )}
       {...props}
@@ -55,7 +55,7 @@ function AlertDescription({
     <div
       data-slot="alert-description"
       className={cn(
-        "col-span-full px-5 py-2.5 [&_a]:underline [&_a]:underline-offset-3 [&_p:not(:last-child)]:mb-4",
+        "px-3 pt-2 pb-0.5 text-balance [&_a]:underline [&_a]:underline-offset-3 [&_p:not(:last-child)]:mb-4",
         className
       )}
       {...props}

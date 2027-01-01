@@ -9,8 +9,7 @@ const buttonVariants = cva(
     variants: {
       variant: {
         default: "keycap keycap-orange text-primary-foreground",
-        outline:
-          "border-border text-foreground hover:bg-accent aria-expanded:bg-accent",
+        outline: "keycap keycap-cream text-foreground",
         secondary: "keycap keycap-black text-secondary-foreground",
         ghost: "text-foreground hover:bg-accent aria-expanded:bg-accent",
         destructive: "keycap keycap-red text-destructive-foreground",

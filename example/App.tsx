@@ -39,6 +39,7 @@ import {
   DropdownMenuSeparator,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu"
+import { IndicatorPanel } from "@/components/ui/indicator-panel"
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
 import {
@@ -84,6 +85,15 @@ const TEA = [
   ["Teh-O", "Tea, sugar"],
   ["Teh-O kosong", "Tea, nothing added"],
 ]
+
+const READY = {
+  label: "Order ready",
+  instruction: "Collect it at the counter.",
+}
+const FAILED = {
+  label: "Payment failed",
+  instruction: "Try another card, or pay at the counter.",
+}
 
 function DrinksTable({ drinks }: { drinks: string[][] }) {
   return (
@@ -190,16 +200,12 @@ function Parts() {
               <Badge variant="destructive">Sold out</Badge>
               <Badge variant="outline">Halal</Badge>
             </div>
+            <IndicatorPanel ready={READY} failed={FAILED} lit="ready" />
+            <IndicatorPanel ready={READY} failed={FAILED} lit="failed" />
+            <IndicatorPanel ready={READY} failed={FAILED} />
             <Alert>
-              <CoffeeIcon />
-              <AlertTitle>Order ready</AlertTitle>
-              <AlertDescription>Collect it at the counter.</AlertDescription>
-            </Alert>
-            <Alert variant="destructive">
-              <AlertTitle>Payment failed</AlertTitle>
-              <AlertDescription>
-                Try another card, or pay at the counter.
-              </AlertDescription>
+              <AlertTitle>Card saved</AlertTitle>
+              <AlertDescription>Use it for your next order.</AlertDescription>
             </Alert>
             <div className="flex gap-3">
               <DropdownMenu>
