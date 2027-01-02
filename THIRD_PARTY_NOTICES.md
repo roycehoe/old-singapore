@@ -30,3 +30,11 @@ The three photographs in [palette/sources/photos](palette/sources/photos) have t
 
 - [Yishun](palette/sources/photos/buildings_hdb_pink_yishun.jpg) and [Hougang](palette/sources/photos/buildings_hdb_mint_yellow_hougang.jpg) are cropped and resized from the Housing & Development Board's [Annual Report 1985/86](https://commons.wikimedia.org/wiki/File:HDB_Annual_Report_1985-1986.pdf), PDF pages 71 and 13 respectively. Collection of My Community SG. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - [Sofa](palette/sources/photos/sofa.jpg) is a cropped, resized and colour-corrected version of [HDB living room (1970s and 1980s), Singapore History Gallery, National Museum of Singapore](https://commons.wikimedia.org/wiki/File:HDB_living_room_%281970s_and_1980s%29,_Singapore_History_Gallery,_National_Museum_of_Singapore_-_20151125-01.jpg) by Jacklee, 25 November 2015. The original and this version are licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+## Ticket machine fonts
+
+The three fonts in [example/ticket-machine/fonts](example/ticket-machine/fonts) are licensed under the SIL Open Font License 1.1. The repository's MIT licence does not cover them. The built [example/ticket-machine/index.html](example/ticket-machine/index.html) contains the same fonts.
+
+- Caprasimo: [OFL-caprasimo.txt](example/ticket-machine/fonts/OFL-caprasimo.txt)
+- Oswald: [OFL-oswald.txt](example/ticket-machine/fonts/OFL-oswald.txt)
+- Inter: [OFL-inter.txt](example/ticket-machine/fonts/OFL-inter.txt)

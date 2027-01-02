@@ -79,6 +79,12 @@ export function HomeHero() {
 
 See [example/App.tsx](example/App.tsx) for a whole page with every part.
 
+## Example: ticket machine
+
+[![Bak chor mee ticket machine web page](example/ticket-machine/screenshot.png)](https://roycehoe.github.io/coinophone-theme/example/ticket-machine/)
+
+[Try the ticket machine.](https://roycehoe.github.io/coinophone-theme/example/ticket-machine/) It works like a ramen shop ticket machine for a bak chor mee (minced pork noodles) stall, written in plain HTML, CSS and JavaScript instead of React. It uses the theme's colours and key styles. See [example/ticket-machine/README.md](example/ticket-machine/README.md) to change it.
+
 ## Things to know
 
 - `Button` variant `"default"` is the orange key, `"secondary"` the black key, `"destructive"` the red key and `"outline"` the cream key. Only `ghost` and `link` are flat.
