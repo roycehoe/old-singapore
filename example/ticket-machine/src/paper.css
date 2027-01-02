@@ -1,0 +1,2 @@
+/* paper fibre for the slips and the ticket */
+:root{--fibre:url("data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 160 160%22><filter id=%22f%22><feTurbulence type=%22fractalNoise%22 baseFrequency=%22.12 .3%22 numOctaves=%223%22 seed=%224%22/><feColorMatrix values=%220 0 0 0 .3 0 0 0 0 .2 0 0 0 0 .1 0 0 0 .34 -.13%22/></filter><rect width=%22160%22 height=%22160%22 filter=%22url%28%23f%29%22/></svg>") 0 0/160px 160px}

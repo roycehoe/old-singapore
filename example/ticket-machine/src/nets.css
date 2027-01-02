@@ -1,0 +1,64 @@
+
+/* Built for NETS from the start. There is no coin slot, no coin return and nothing bolted on.
+   Every colour below is measured from a photo. colours.md lists the sources. */
+:root{--phone-orange:#f39242;--phone-base:#eee5d6;--phone-key:#352725;--salmon:#e9ac98;--leaflet:#f6d22d;--playground:#6e81a7;--sofa:#adb46b;--tan:#d2b183;--bus-red:#980e0d;--tile:#5b3c14;--lcd:#9a9a4b;--lcd-ink:#1c1f12;--figures:#ff3b2a;--passcard:#e4c19b;--passband:#4c5840;--ochre:#d8a156}
+/* the body in the coin phone's orange */
+.machine{background:linear-gradient(90deg,rgba(255,255,255,.3),rgba(255,255,255,0) 3% 97%,rgba(120,50,8,.28)),linear-gradient(#f8a45c,var(--phone-orange) 6% 94%,#e5822f);
+ box-shadow:0 0 0 1px rgba(60,24,4,.8),inset 0 1.5px 0 rgba(255,255,255,.65),inset 0 -6px 0 -1px #c9651f,inset 0 -7px 0 -1px rgba(60,24,4,.5),0 8px 16px 2px rgba(53,30,16,.42)}
+.printer{box-shadow:0 0 0 1.5px #c9651f,0 0 0 2.5px rgba(60,24,4,.5),0 3px 0 1.5px #ffc48c}
+/* the band in the phone's off-white: the name on the left, what there is to pay on the right */
+.band{background:linear-gradient(#d9c7a4 0 9px,var(--phone-base) 9px)}.dark{fill:var(--phone-key)}.pale{fill:var(--phone-orange)}
+.sign{left:16px;right:auto;top:26px;font-size:37px;color:var(--phone-key)}
+.lock{left:auto;right:12px;top:15px}
+.credit::before{content:"To pay";font:500 14px/1 Oswald;color:var(--phone-base)}.credit .on{fill:var(--figures)}
+/* taller buttons fill the space the coin return had */
+.panel{gap:6px}.item{height:50px}.slip{height:35px;gap:1px}.slip>b{font-size:13.6px}.slip>i{font-size:11.5px}.slip>b,.slip>i{color:inherit}.item{--ink:var(--phone-key)}
+.bowl{--card:var(--phone-orange)}.dry{--card:var(--leaflet)}.soup{--card:#8f9cb8}.add{--card:var(--salmon)}.ask{--card:var(--phone-base)}.side-dish{--card:var(--sofa)}.where{--card:var(--tan)}
+.return{--ink:var(--phone-base);--card:var(--bus-red);color:var(--ink)}
+.return .slip{background:radial-gradient(70% 90% at 42% 46%,rgba(255,255,255,.2),rgba(255,255,255,0)),linear-gradient(var(--card) 0 0)}
+.side{gap:12px}
+/* the display shows the order, then the QR code, in the same dots */
+.screen{background:linear-gradient(160deg,rgba(255,255,255,.16),rgba(255,255,255,0) 40%),var(--lcd);position:relative}
+.screen canvas{--dot-on:var(--lcd-ink);--dot-off:#929245;height:calc(124px*var(--dot))}
+.screen.ask{animation:look .45s 2}@keyframes look{50%{background-color:#cfd07a}}
+.code{position:absolute;left:50%;top:calc(8px + 66px*var(--d,2));width:82px;height:82px;margin-left:-41px}
+/* the tap pad: one big moulded key that does not move, made like the coin phone's black keys */
+.pad{position:relative;flex:none;height:64px;border-radius:7px;color:var(--phone-base);background:linear-gradient(rgba(255,255,255,.17),rgba(255,255,255,.03) 46%,rgba(0,0,0,.14)),var(--phone-key);
+ box-shadow:0 0 0 1px rgba(30,14,8,.9),inset 0 1.5px 0 rgba(255,255,255,.42),inset 1.500px 0 0 rgba(255,255,255,.14),inset 0 -5px 0 -1px #1a1110,0 3px 5px rgba(60,36,20,.5)}
+.pad b{position:absolute;left:14px;top:25px;font:600 24px/1 Oswald;letter-spacing:.02em}
+.mark{position:absolute;right:12px;top:19px;width:66px;fill:none;stroke:currentColor;stroke-width:2.300;stroke-linecap:round;stroke-linejoin:round}
+.lamps{position:absolute;left:14px;top:9px;display:flex;gap:7px}.lamps i{width:15px;height:6px;border-radius:2px;background:#120b0a;box-shadow:inset 0 1px 1px #000,0 .5px 0 rgba(255,255,255,.25)}
+[data-state=waiting] .lamps i:first-child,[data-state=ready] .lamps i:first-child,[data-state=read] .lamps i{background:radial-gradient(#f2ffd9,#58e03a 70%);box-shadow:0 0 5px 1px rgba(90,235,60,.75)}
+[data-state=waiting] .lamps i:first-child{animation:blink 1.400s infinite}@keyframes blink{50%{opacity:.15}}
+/* with motion turned off a blink would look the same as a steady lamp, so the waiting lamp stays dark */
+@media(prefers-reduced-motion:reduce){[data-state=waiting] .lamps i:first-child{opacity:.15}}
+[data-state=read] .lamps i{animation:lamp .12s backwards}.lamps i:nth-child(2){animation-delay:.12s!important}.lamps i:nth-child(3){animation-delay:.24s!important}.lamps i:nth-child(4){animation-delay:.36s!important}@keyframes lamp{from{background:#120b0a;box-shadow:none}}
+.pair{margin:0;grid-template-columns:1fr}.pair .item{height:50px}.pair .slip{height:35px}.pair .slip>b{font-size:15px}
+.printer{flex:1;height:auto;min-height:150px}
+/* on the counter: a phone, and a bank card in the colours of the 1984 POSB Passcard */
+.purse{gap:34px;min-height:96px;padding:14px 0 10px;background:linear-gradient(rgba(20,8,2,.5),rgba(20,8,2,0) 22px),linear-gradient(#e6d8c5 2px,transparent 2px) 50% 0/39px 39px,linear-gradient(90deg,#e6d8c5 2px,transparent 2px) 50% 0/39px 39px,var(--tile)}.purse button{position:relative;filter:drop-shadow(0 4px 3px rgba(20,8,2,.6))}
+.phone{width:38px;height:72px;border-radius:8px;background:#15181c;box-shadow:inset 0 0 0 1px #59616a}
+.phone i{position:absolute;inset:3px;border-radius:5.500px;background:linear-gradient(#fff,#fff) 50% 50%/16px 1.500px no-repeat,linear-gradient(#35424f,#222b34)}
+.phone i::before{content:"";position:absolute;inset:21px 6px;--m:#fff;background:conic-gradient(#fff 0 0) 0 0/6px 1.500px,conic-gradient(#fff 0 0) 0 0/1.500px 6px,conic-gradient(#fff 0 0) 100% 0/6px 1.500px,conic-gradient(#fff 0 0) 100% 0/1.500px 6px,conic-gradient(#fff 0 0) 0 100%/6px 1.500px,conic-gradient(#fff 0 0) 0 100%/1.500px 6px,conic-gradient(#fff 0 0) 100% 100%/6px 1.500px,conic-gradient(#fff 0 0) 100% 100%/1.500px 6px;background-repeat:no-repeat}
+.card{width:92px;height:58px;border-radius:5px;background:linear-gradient(#0000 15px,var(--ochre) 15px 17px,#0000 17px 19px,var(--passband) 19px 37px,#0000 37px 39px,var(--ochre) 39px 41px,#0000 41px),var(--passcard);box-shadow:inset 0 1px 0 rgba(255,255,255,.6)}
+.card b{position:absolute;left:0;right:0;top:19px;font:700 12px/18px Inter;letter-spacing:-.01em;text-align:center;color:var(--passcard)}
+/* the ticket, like a Channel 5 programme card */
+.ticket{padding:1.7em .7em 1.8em;text-align:center;text-transform:uppercase;font-weight:600;border:0}
+.ticket p{margin:0}.ticket .no{font-size:2.7em;line-height:1.25;letter-spacing:.02em}
+/* the stall punches the corner, clear of the words */
+.punched .ticket::after{right:1.2em;top:1.9em}
+.part+.part{margin-top:1em}.said{display:flex;justify-content:center;gap:1em;font-size:1.13em;line-height:1.6;white-space:nowrap}
+.purse.paying{z-index:6}
+.ready button{animation:lift .5s ease-out 1}@keyframes lift{40%{transform:translateY(-9px)}}
+@media(max-width:689px){
+ .machine{grid-template:"band band" 96px "panel panel" auto "unit pad" 1fr "unit pair" 64px "printer printer" 190px/196px minmax(0,1fr);gap:14px 14px}
+ .sign{left:12px;top:12px;font-size:29px}.credit{width:170px}
+ .unit{grid-area:unit}.screen canvas{--dot:2;height:248px}
+ .pad{grid-area:pad;height:auto}.pad b{top:36px;font-size:22px}.mark{width:92px;top:auto;bottom:18px;right:14px}.lamps{top:14px}
+ .pair{gap:0}.pair .item{height:auto!important;align-self:stretch}.pair .slip{height:calc(100% - 9px)}
+ .printer{min-height:0}
+ .item{height:50px}.slip>b{font-size:13px}
+ .purse{order:0;top:auto;bottom:0;min-height:88px;padding:8px 0 4px}main{padding-top:6px}
+}
+@media(max-width:380px){.machine{grid-template-columns:190px minmax(0,1fr);gap:14px 10px}.unit{padding-inline:8px}.mark{width:84px}.pad b{font-size:19px;left:10px}.lamps{left:10px;gap:5px}.slip>b{font-size:12.3px}.pair .slip>b{font-size:15px}}
+@media(max-width:689px){main{max-width:460px}}
