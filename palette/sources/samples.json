@@ -1,0 +1,39 @@
+{
+  "files": {
+    "film_hawker84.jpg": {"size": [768, 512], "sha256": "6b2b64d9517f1085190d725e4e32b4d01296ab7be0fe64466f1c9e323ee614f0"},
+    "phone.jpg": {"size": [1200, 801], "sha256": "e6cbe7a3b273542c2229bcff72572c9ad1e0660acd0c9c0150cda6337f15fff4"},
+    "our_home_covers.jpg": {"size": [1000, 645], "sha256": "b7f52f298fa343460a879f3e7bf0656e7e6748999fbbb76b1a408c246b2323bf"},
+    "dragon.jpg": {"size": [640, 366], "sha256": "1cb7769d458b421d49488c3260452e20b21d7b2a82c82a2968e4bd364cc2d15b"},
+    "hawker.jpg": {"size": [768, 512], "sha256": "af097c12bd3943b9665c5c9450afe105236543ec176b9ff945c3ba588a1db9ac"},
+    "bus.jpg": {"size": [288, 255], "sha256": "4309cc532084603ac9759298571d6864c9103895d3708ce8fe200d7c77d6df08"},
+    "1984_Total_Defence.jpg": {"size": [900, 245], "sha256": "5fc5870d60e992815156c268de551c8f4fddec77d44de704ddbdbadcb150ed3a"},
+    "buildings_hdb_pink_yishun.jpg": {"size": [900, 588], "sha256": "ba911fcf3088d570121296b97ad18479fc81c9ec8e9f12ceba1a670bbfffca45", "included": true},
+    "buildings_hdb_mint_yellow_hougang.jpg": {"size": [360, 735], "sha256": "cbf918b2bf6d48b58f7f3a8c903195afeba6ad9bc5a907c9bd98025ba2bcc1d2", "included": true},
+    "1322039.jpg": {"size": [1200, 801], "sha256": "147908e78ac653c8b9c1b90a33e000390746a7069164d49f4dd21506decba60d"},
+    "sofa.jpg": {"size": [900, 459], "sha256": "a958a576e2307f0be2d04b05984292018da4c5eec1f1cc17c5866c511d2869f7", "included": true},
+    "gap_postcard_chinatown_by_day.jpg": {"size": [1200, 782], "sha256": "c5d18b9ffb2f92b67f8d6c5801e4098005293a7f1720f384d12ad86fc0be98c2", "neutral": [540, 695, 840, 707]},
+    "buildings_dynasty_hotel_green_roof.jpg": {"size": [528, 688], "sha256": "5285e23f0f1ba395ad7ca6c2999b7a829b72174b58626d8f05f3e68c44e334a5"}
+  },
+  "samples": {
+    "hawker-floor": {"file": "film_hawker84.jpg", "box": [0, 0, 768, 512], "groups": 12, "rank": 4, "floor_detail": [215, 368, 322, 440]},
+    "phone-key": {"file": "phone.jpg", "box": [802, 366, 836, 386], "groups": 4, "rank": 1},
+    "magazine-brown": {"file": "our_home_covers.jpg", "box": [92, 12, 200, 83], "groups": 4, "rank": 1},
+    "playground-tile": {"file": "dragon.jpg", "box": [32, 320, 288, 340], "groups": 12, "rank": 1},
+    "hawker-concrete": {"file": "hawker.jpg", "box": [522, 445, 599, 496], "groups": 4, "rank": 1},
+    "phone-base": {"file": "phone.jpg", "box": [864, 628, 960, 656], "groups": 4, "rank": 1, "before_adjustment": "#aba193", "by_eye": "#eee5d6"},
+    "phone-card": {"file": "phone.jpg", "box": [489, 478, 576, 494], "groups": 4, "rank": 2, "before_adjustment": "#cfc1a7", "by_eye": "#c5c3b8"},
+    "magazine-tan": {"file": "our_home_covers.jpg", "box": [462, 161, 484, 580], "groups": 4, "rank": 1},
+    "phone-orange": {"file": "phone.jpg", "box": [480, 312, 576, 336], "groups": 4, "rank": 2},
+    "bus-red": {"file": "bus.jpg", "box": [14, 178, 72, 204], "groups": 4, "rank": 1},
+    "stamp-red": {"file": "1984_Total_Defence.jpg", "box": [40, 107, 76, 117], "groups": 1, "rank": 1},
+    "yishun-salmon": {"file": "buildings_hdb_pink_yishun.jpg", "box": [4, 229, 56, 416], "groups": 12, "rank": 2},
+    "corridor-yellow": {"file": "buildings_hdb_mint_yellow_hougang.jpg", "box": [109, 217, 297, 367], "groups": 12, "rank": 1},
+    "leaflet-yellow": {"file": "1322039.jpg", "box": [801, 468, 813, 504], "groups": 4, "rank": 4},
+    "sofa-green": {"file": "sofa.jpg", "box": [558, 169, 630, 188], "groups": 12, "rank": 1},
+    "shutter-green": {"file": "gap_postcard_chinatown_by_day.jpg", "box": [561, 316, 578, 367], "groups": 12, "rank": 1},
+    "orchard-green": {"file": "buildings_dynasty_hotel_green_roof.jpg", "box": [173, 80, 359, 112], "groups": 12, "rank": 6},
+    "awning-turquoise": {"file": "gap_postcard_chinatown_by_day.jpg", "box": [718, 427, 750, 448], "groups": 1, "rank": 1},
+    "dragon-blue": {"file": "dragon.jpg", "box": [478, 109, 504, 183], "groups": 4, "rank": 1},
+    "stamp-violet": {"file": "1984_Total_Defence.jpg", "box": [431, 62, 447, 71], "groups": 4, "rank": 1}
+  }
+}

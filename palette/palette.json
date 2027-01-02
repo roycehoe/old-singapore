@@ -6,11 +6,12 @@
       "name": "Hawker floor",
       "hex": "#201613",
       "group": "Darks and a grey",
-      "origin": "Tiled floor of a Chinatown hawker centre, in shade",
+      "origin": "Shadows across a Chinatown hawker centre, including the tiled floor",
       "date": "1 July 1984",
       "use": "Dark page",
       "source": {
         "name": "National Archives of Singapore",
+        "credit": "Ministry of Information and the Arts Collection, courtesy of National Archives of Singapore",
         "url": "https://www.nas.gov.sg/archivesonline/photographs/record-details/ef4c8761-1161-11e3-83d5-0050568939ad"
       }
     },
@@ -50,7 +51,7 @@
       "use": "Table headings",
       "source": {
         "name": "Remember Singapore",
-        "url": "https://remembersingapore.org/2025/07/31/singapore-recognisable-logos-1"
+        "url": "https://remembersingapore.org/2012/01/06/our-favourite-playgrounds-of-yesteryears/"
       }
     },
     {
@@ -63,6 +64,7 @@
       "use": "Sold out, disabled",
       "source": {
         "name": "National Archives of Singapore",
+        "credit": "Ministry of Information and the Arts Collection, courtesy of National Archives of Singapore",
         "url": "https://www.nas.gov.sg/archivesonline/photographs/record-details/f131f530-1161-11e3-83d5-0050568939ad"
       }
     },
@@ -189,6 +191,7 @@
     },
     {
       "id": "sofa-green",
+      "note": "Photo corrected against a black-and-white wall print.",
       "name": "Sofa green",
       "hex": "#adb46b",
       "group": "Accents",
@@ -197,6 +200,7 @@
       "use": "Open, success on dark, charts",
       "source": {
         "name": "Wikimedia Commons",
+        "credit": "Jacklee, CC BY-SA 4.0",
         "url": "https://commons.wikimedia.org/wiki/File:HDB_living_room_(1970s_and_1980s),_Singapore_History_Gallery,_National_Museum_of_Singapore_-_20151125-01.jpg"
       }
     },
@@ -251,7 +255,7 @@
       "use": "Footer, charts",
       "source": {
         "name": "Remember Singapore",
-        "url": "https://remembersingapore.org/2025/07/31/singapore-recognisable-logos-1"
+        "url": "https://remembersingapore.org/2012/01/06/our-favourite-playgrounds-of-yesteryears/"
       }
     },
     {

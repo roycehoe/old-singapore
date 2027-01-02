@@ -1,0 +1,5 @@
+__pycache__/
+photos/*
+!photos/buildings_hdb_pink_yishun.jpg
+!photos/buildings_hdb_mint_yellow_hougang.jpg
+!photos/sofa.jpg

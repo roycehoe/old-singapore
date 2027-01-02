@@ -28,7 +28,7 @@ The template takes its main colours from a 20-colour palette and adds extra shad
 npx shadcn@latest add roycehoe/coinophone-theme/palette
 ```
 
-See [palette/README.md](palette/README.md) for where each colour comes from.
+See [the palette](palette/README.md) for where each colour comes from and [the source files](palette/sources/README.md) for the measurements and photo credits.
 
 ## Terminal theme
 
